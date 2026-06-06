@@ -1,0 +1,260 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Data Analytics Dashboard</title>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    min-height:100vh;
+}
+
+/* Header */
+
+.header{
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+.header h1{
+    font-size:20px;
+}
+
+.header h3{
+    margin-top:10px;
+}
+
+/* Cards */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    padding:20px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.card h2{
+    color:#764ba2;
+    font-size:35px;
+}
+
+.card p{
+    margin-top:10px;
+    color:#555;
+}
+
+/* Chart Section */
+
+.chart-container{
+    background:white;
+    margin:20px;
+    padding:20px;
+    border-radius:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Analytics */
+
+.analytics{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+    padding:20px;
+}
+
+.box{
+    background:white;
+    padding:20px;
+    border-radius:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.box h2{
+    color:#764ba2;
+    margin-bottom:15px;
+}
+
+.box p{
+    margin:10px 0;
+}
+
+/* Footer */
+
+.footer{
+    text-align:center;
+    padding:30px;
+}
+
+.logout{
+    background:#ff4d4d;
+    color:white;
+    text-decoration:none;
+    padding:12px 25px;
+    border-radius:10px;
+    font-weight:bold;
+}
+
+.logout:hover{
+    background:#e60000;
+}
+
+@media(max-width:768px){
+
+.analytics{
+    grid-template-columns:1fr;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="header">
+
+    <h1>📊 Data Analytics Dashboard</h1>
+
+    <h3>Welcome, Shri Samyuktha Varshini 👋</h3>
+
+    <p>Real-Time Business Intelligence & Performance Monitoring</p>
+
+</div>
+
+<div class="cards">
+
+    <div class="card">
+        <h2>12,450</h2>
+        <p>Total Users</p>
+    </div>
+
+    <div class="card">
+        <h2>₹2.5L</h2>
+        <p>Monthly Revenue</p>
+    </div>
+
+    <div class="card">
+        <h2>45,890</h2>
+        <p>Website Visits</p>
+    </div>
+
+    <div class="card">
+        <h2>78%</h2>
+        <p>Growth Rate</p>
+    </div>
+
+</div>
+
+<div class="chart-container">
+
+    <h2>📈 Monthly Performance</h2>
+
+    <canvas id="salesChart"></canvas>
+
+</div>
+
+<div class="analytics">
+
+    <div class="box">
+
+        <h2>Performance Overview</h2>
+
+        <p>✔ User Engagement : 92%</p>
+
+        <p>✔ Customer Satisfaction : 88%</p>
+
+        <p>✔ Revenue Growth : 75%</p>
+
+        <p>✔ Conversion Rate : 68%</p>
+
+        <p>✔ Data Accuracy : 96%</p>
+
+    </div>
+
+    <div class="box">
+
+        <h2>Profile Information</h2>
+
+        <p><b>Name:</b> Shri Samyuktha Varshini</p>
+
+        <p><b>Role:</b> Data Analyst</p>
+
+        <p><b>Department:</b> Business Intelligence</p>
+
+        <p><b>Status:</b> Active</p>
+
+        <p><b>Location:</b> India</p>
+
+    </div>
+
+</div>
+
+<div class="footer">
+
+    <a href="login.html" class="logout">
+        Logout
+    </a>
+
+</div>
+
+<script>
+
+const ctx = document.getElementById('salesChart');
+
+new Chart(ctx, {
+    type: 'line',
+    data: {
+        labels: [
+            'Jan',
+            'Feb',
+            'Mar',
+            'Apr',
+            'May',
+            'Jun'
+        ],
+        datasets: [{
+            label: 'Monthly Performance',
+            data: [
+                12,
+                19,
+                15,
+                25,
+                22,
+                35
+            ],
+            borderColor: '#764ba2',
+            backgroundColor: 'rgba(118,75,162,0.2)',
+            fill: true,
+            tension: 0.4
+        }]
+    }
+});
+
+</script>
+
+</body>
+</html>
+```
